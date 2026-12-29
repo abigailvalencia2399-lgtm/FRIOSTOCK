@@ -1,4 +1,4 @@
-import {useEffect,useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {createClient} from '@supabase/supabase-js';
 import {Snowflake,LayoutDashboard,Package,ArrowDownToLine,ArrowUpFromLine,Thermometer,LogOut,RefreshCw,AlertTriangle,Search} from 'lucide-react';
 const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_ANON_KEY;
